@@ -1,0 +1,9 @@
+
+{
+  "name": "Smart To-Do",
+  "description": "Professional AI-powered task management with smart reminders and productivity insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
